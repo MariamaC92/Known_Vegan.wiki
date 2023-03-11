@@ -13,3 +13,4 @@ Welcome to the Known_Vegan wiki!
 * /rezept/:id
 - Datensparsamkeit beachten!!
 
+Next Step am So: Grundstruktur mit den 4 Hauptkomponenten erstellen (in neuer Github-Repo) 
