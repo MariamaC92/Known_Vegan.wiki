@@ -13,4 +13,5 @@ Welcome to the Known_Vegan wiki!
 3. /rezept/:id (Das Rezept, Aufruf mit ID (legt Jorgo fest) 
 - Datensparsamkeit bei API-Aufrufen beachten!!
 
-**Next Step am So: Grundstruktur mit den 4 Hauptkomponenten erstellen (in neuer Github-Repo) **
+_**Next Step am So: Grundstruktur mit den 4 Hauptkomponenten erstellen (in neuer Github-Repo)**_
+
