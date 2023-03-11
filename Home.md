@@ -1,16 +1,16 @@
 Welcome to the Known_Vegan wiki!
 
 - Ursprüngliches Projekt in React umwandeln.
-- 4 Grundcomponenten:
-* Startseite(Uwe)
-* Leere Startseite(Gruppe)
-* Rezeptliste (Jorgos)
-* Rezeptseite (Mariama, Andreas)
+- Grund-Komponenten:
+1. Leere Startseite(Gruppe)
+2. Startseite (Uwe)
+3. Rezeptliste (Jorgos)
+4. Rezeptseite (Mariama, Andreas)
 - Datenstruktur festlegen mit Content Model. Jeder trägt 3 Rezepte bei. 
 - React Routing einbinden. 
-* / startseite
-* /rezeptliste/:filter
-* /rezept/:id
-- Datensparsamkeit beachten!!
+/ (Startseite)
+/rezeptliste/:filter (Liste der Rezepte, Aufruf mit Filter (legt Uwe fest)) 
+/rezept/:id (Das Rezept, Aufruf mit ID (legt Jorgo fest) 
+- Datensparsamkeit bei API-Aufrufen beachten!!
 
 Next Step am So: Grundstruktur mit den 4 Hauptkomponenten erstellen (in neuer Github-Repo) 
